@@ -1,0 +1,8 @@
+{
+  "board": {
+    "fqbn": "arduino:avr:uno",
+    "name": "Arduino Uno"
+  },
+  "port": "COM3",
+  "status": "idle"
+}

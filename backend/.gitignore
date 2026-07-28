@@ -1,0 +1,11 @@
+# Environment variables
+.env
+.env.*
+
+# Node modules
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Mac
+.DS_Store
